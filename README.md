@@ -193,7 +193,7 @@ https://httpbin.org,100,0,100.00%,150ms,Active
 
 ### Prerequisites
 
-- Go 1.26 or later
+- Go 1.26.12 or later
 - Make (optional, for using Makefile)
 
 ### Building
