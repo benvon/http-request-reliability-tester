@@ -288,3 +288,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Built with Go
 - Uses public HTTP endpoints for testing
 - Emulates Chrome browser behavior for realistic testing
+
+<!-- Temporary PR for hosted QA verification. -->
